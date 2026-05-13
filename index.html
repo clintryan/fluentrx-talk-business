@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talk Business | FluentRx</title>
+  <meta name="description" content="Structured business English coaching built around video analysis, vocabulary, and confident speaking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8mwG0K/g9hgbRr5iXq9g6xg0yQ5u8lw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"]
+          },
+          colors: {
+            primary: "#0A5CFF",
+            "primary-dark": "#0847CC",
+            "primary-light": "#E6F0FF",
+            accent: "#E07A5F",
+            "accent-dark": "#C4614A",
+            "accent-light": "#FDEAE6",
+            secondary: "#64748B",
+            "secondary-dark": "#475569",
+            "secondary-light": "#F1F5F9",
+            background: "#FBFBFB",
+            "background-strong": "#EDEDEE",
+            "background-light": "#F9FAFB",
+            surface: "#FFFFFF",
+            border: "#E5E7EB",
+            dark: "#2F3B4C",
+            text: "#2F3B4C"
+          },
+          boxShadow: {
+            glow: "0 0 0 1px var(--color-primary)"
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --color-primary: #0A5CFF;
+      --color-primary-dark: #0847CC;
+      --color-primary-light: #E6F0FF;
+      --color-accent: #E07A5F;
+      --color-accent-dark: #C4614A;
+      --color-accent-light: #FDEAE6;
+      --color-secondary: #64748B;
+      --color-secondary-dark: #475569;
+      --color-secondary-light: #F1F5F9;
+      --color-background: #FBFBFB;
+      --color-background-strong: #EDEDEE;
+      --color-background-light: #F9FAFB;
+      --color-text: #2F3B4C;
+      --color-text-dark: #2F3B4C;
+      --color-surface: #FFFFFF;
+      --color-border: #E5E7EB;
+      --color-heading: var(--color-text);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--color-background);
+      color: var(--color-text-dark);
+    }
+
+    .hero-heading {
+      color: var(--color-heading);
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      margin-bottom: 1rem;
+    }
+
+    .section-heading {
+      color: var(--color-heading);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-body {
+      font-size: 1.125rem;
+      color: var(--color-text);
+      opacity: 0.85;
+    }
+
+    .section-body {
+      font-size: 1.125rem;
+      color: var(--color-text);
+      opacity: 0.75;
+    }
+
+    .card-heading {
+      color: var(--color-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .card-body {
+      color: var(--color-text);
+      font-size: 1rem;
+      line-height: 1.65;
+      opacity: 0.85;
+    }
+
+    .text-muted {
+      color: var(--color-text);
+      opacity: 0.6;
+    }
+
+    .base-card {
+      background: var(--color-surface);
+      border: 2px solid #f3f4f6;
+      border-radius: 1rem;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 1.5rem;
+    }
+
+    @media (min-width: 640px) {
+      .base-card {
+        padding: 2rem;
+      }
+    }
+
+    .base-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(10, 92, 255, 0.2);
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+    }
+
+    .base-card.no-hover:hover {
+      transform: none;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+      border-color: #f3f4f6;
+    }
+
+    .primary-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      border-radius: 9999px;
+      background: var(--color-accent);
+      color: white;
+      font-weight: 600;
+      padding: 0.85rem 1.6rem;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(224, 122, 95, 0.24);
+      transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .primary-button::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 -120%;
+      width: 60%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      transition: left 0.5s ease;
+    }
+
+    .primary-button:hover {
+      background: var(--color-accent-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 14px 26px rgba(196, 97, 74, 0.28);
+    }
+
+    .primary-button:hover::before {
+      left: 130%;
+    }
+
+    .workflow-card-animated {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    .workflow-card-animated.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .animate-fade-in {
+      animation: fadeIn 0.3s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .line-clamp-2,
+    .line-clamp-3 {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .line-clamp-2 {
+      -webkit-line-clamp: 2;
+    }
+
+    .line-clamp-3 {
+      -webkit-line-clamp: 3;
+    }
+
+    .topic-thumb {
+      min-height: 12.656rem;
+      background:
+        radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%),
+        linear-gradient(135deg, rgba(10, 92, 255, 0.98), rgba(8, 71, 204, 0.92));
+    }
+
+    .topic-pill {
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(6px);
+    }
+
+    .topic-card-link:hover .topic-arrow {
+      transform: translateX(4px);
+    }
+
+    .tab-active {
+      background: var(--color-primary);
+      color: white;
+      border-color: var(--color-primary);
+    }
+
+    .tab-inactive {
+      background: var(--color-surface);
+      color: var(--color-secondary);
+      border-color: var(--color-border);
+    }
+
+    .toggle-active {
+      border-color: var(--color-primary);
+      background: rgba(10, 92, 255, 0.05);
+      color: var(--color-primary);
+    }
+
+    .toggle-inactive {
+      border-color: var(--color-border);
+      color: var(--color-secondary);
+    }
+
+    .topic-nav[disabled] {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body class="antialiased">
+  <section class="w-full min-w-full bg-background pt-16 pb-16 lg:pt-28 lg:pb-28" style="background-image: url('./roundedbg-strong.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-2 items-start lg:items-center gap-12">
+        <div class="text-center lg:text-left">
+          <h1 class="hero-heading">Structured thinking. Decisive speaking.</h1>
+          <div class="hero-body mb-8">
+            <p>Understanding the video is easy. Explaining your takeaway is hard.</p>
+            <p class="mt-4">We replace generic conversation practice with structured video analysis. You get the frameworks you need to organize your thoughts and deliver clear opinions.</p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start mb-8 lg:mb-0 gap-4">
+            <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="primary-button w-full sm:w-auto sm:min-w-[200px]">
+              <i class="fas fa-calendar-check"></i>
+              <span>Book a Free Intro Call</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex justify-center mt-10 lg:mt-0">
+          <div class="relative w-full max-w-lg">
+            <div class="w-full rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-[1.01]" style="aspect-ratio: 1.43;">
+              <img src="./talk-business.png" alt="Talk Business Course" class="w-full h-full object-cover object-center">
+            </div>
+            <div class="absolute -top-4 -left-4 w-20 h-20 bg-primary/5 rounded-full blur-xl"></div>
+            <div class="absolute -bottom-4 -right-4 w-16 h-16 bg-secondary/5 rounded-full blur-xl"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute top-20 left-10 w-20 h-20 bg-primary/5 rounded-full blur-xl"></div>
+      <div class="absolute bottom-20 right-10 w-32 h-32 bg-secondary/5 rounded-full blur-xl"></div>
+    </div>
+  </section>
+
+  <section class="bg-background py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="mx-auto max-w-4xl text-center mb-12">
+        <h2 class="section-heading">How it works.</h2>
+      </div>
+
+      <div class="mx-auto max-w-6xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="base-card">
+            <div class="flex flex-col h-full text-left">
+              <div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 mb-6 mx-auto">
+                <i class="fas fa-chart-line text-primary text-xl"></i>
+              </div>
+              <h3 class="card-heading text-center mb-3">You talk. We measure.</h3>
+              <p class="card-body text-center">
+                <span class="block text-dark font-semibold mb-2">75% of every session is you speaking.</span>
+                We track this using transcription software. But this isn't random chat. You summarize information, explain data, and defend your opinions. An expert guides you through each step.
+              </p>
+            </div>
+          </div>
+
+          <div class="base-card">
+            <div class="flex flex-col h-full text-left">
+              <div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 mb-6 mx-auto">
+                <i class="fas fa-sync-alt text-primary text-xl"></i>
+              </div>
+              <h3 class="card-heading text-center mb-3">Feedback that sticks.</h3>
+              <p class="card-body text-center">
+                <span class="block text-dark font-semibold mb-2">Real-time correction plus detailed notes.</span>
+                We fix errors during drills so you can improve immediately. After each session, you get detailed feedback on your grammar, tone, and structure. You always know if you're making sense.
+              </p>
+            </div>
+          </div>
+
+          <div class="base-card">
+            <div class="flex flex-col h-full text-left">
+              <div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 mb-6 mx-auto">
+                <i class="fas fa-briefcase text-primary text-xl"></i>
+              </div>
+              <h3 class="card-heading text-center mb-3">From small talk to strategy.</h3>
+              <p class="card-body text-center">
+                <span class="block text-dark font-semibold mb-2">Practice 13 workplace skills.</span>
+                We cover the full range of business communication. Break the ice with colleagues. Analyze charts. Summarize reports. Deliver formal arguments. All the skills you actually use at work.
+              </p>
+            </div>
+          </div>
+
+          <div class="base-card">
+            <div class="flex flex-col h-full text-left">
+              <div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 mb-6 mx-auto">
+                <i class="fas fa-book-reader text-primary text-xl"></i>
+              </div>
+              <h3 class="card-heading text-center mb-3">Learn definitions at home. Speak in class.</h3>
+              <p class="card-body text-center">
+                <span class="block text-dark font-semibold mb-2">More speaking time, less lecture.</span>
+                We send you the video and vocabulary before the session. Review the definitions on your own time. When class starts, you're ready to speak immediately. Zero minutes on definitions. Every minute on fluency.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="w-full min-w-full py-16 lg:py-24 bg-background-strong js-workflow-toggle" data-default-tab="in-class">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="mx-auto max-w-4xl text-center mb-12">
+        <h2 class="section-heading">The Workflow</h2>
+        <p class="section-body max-w-3xl mx-auto">A structured 3-step cycle. Toggle below to see how we prepare, simulate, and consolidate.</p>
+      </div>
+
+      <div class="flex justify-center mb-16">
+        <div class="inline-flex rounded-lg p-1 bg-surface border border-border shadow-sm">
+          <button class="js-workflow-tab px-6 py-2.5 text-sm font-medium rounded-md border border-transparent transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary/50" data-tab="pre-class">Pre-Class</button>
+          <button class="js-workflow-tab px-6 py-2.5 text-sm font-medium rounded-md border border-transparent transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary/50" data-tab="in-class">In-Class</button>
+          <button class="js-workflow-tab px-6 py-2.5 text-sm font-medium rounded-md border border-transparent transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary/50" data-tab="post-class">Post-Class</button>
+        </div>
+      </div>
+
+      <div class="js-workflow-content hidden" data-tab="pre-class">
+        <div class="mx-auto max-w-4xl">
+          <div class="text-center mb-8">
+            <p class="section-body max-w-2xl mx-auto">We send materials early. Learn definitions on your own time so we don't waste class time.</p>
+          </div>
+
+          <div class="relative">
+            <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-primary/20 hidden lg:block"></div>
+
+            <div class="space-y-8 js-workflow-cards">
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10">
+                    <span class="text-white font-semibold text-xl">1</span>
+                  </div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-film text-primary mr-2"></i>Video Briefing</h3>
+                    <p class="card-body">Get a short summary of the video and simple explanations for any cultural references or confusing jokes.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10">
+                    <span class="text-white font-semibold text-xl">2</span>
+                  </div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-spell-check text-primary mr-2"></i>Vocabulary Practice</h3>
+                    <p class="card-body">Match new words and idioms to their definitions. Fill in the blanks using quotes from the video. Know what words mean before class starts.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10">
+                    <span class="text-white font-semibold text-xl">3</span>
+                  </div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-microphone text-primary mr-2"></i>Pronunciation Practice</h3>
+                    <p class="card-body">Listen to short quotes from the video. Copy the intonation and stress of native speakers.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10">
+                    <span class="text-white font-semibold text-xl">4</span>
+                  </div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-lightbulb text-primary mr-2"></i>Idioms &amp; Colloquialisms</h3>
+                    <p class="card-body">Look at casual business expressions used in the video. Practice using them in natural sentences.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10">
+                    <span class="text-white font-semibold text-xl">5</span>
+                  </div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-layer-group text-primary mr-2"></i>Language Structures</h3>
+                    <p class="card-body">Read examples of grammar structures from the video, like showing cause and effect. Write your own sentences using prompts we provide.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="js-workflow-content hidden" data-tab="in-class">
+        <div class="mx-auto max-w-4xl">
+          <div class="text-center mb-8">
+            <p class="section-body max-w-2xl mx-auto">75% speaking time. We move through a step-by-step sequence to build your confidence.</p>
+          </div>
+
+          <div class="relative">
+            <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-primary/20 hidden lg:block"></div>
+
+            <div class="space-y-8 js-workflow-cards">
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">1</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-fire text-primary mr-2"></i>Warm Up</h3>
+                    <p class="card-body">Start with simple personal questions related to the topic. Get speaking immediately.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">2</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-comments text-primary mr-2"></i>Use the Vocabulary</h3>
+                    <p class="card-body">Stop talking about words. Start using them. Answer open-ended questions with your new vocabulary.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">3</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-compress-alt text-primary mr-2"></i>Summarize the Content</h3>
+                    <p class="card-body">Practice being concise. Give a one-sentence summary of the video, then briefly outline the key sections.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">4</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-brain text-primary mr-2"></i>Recall Details</h3>
+                    <p class="card-body">Answer specific questions about facts, numbers, and quotes. We check your listening skills.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">5</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-chart-bar text-primary mr-2"></i>Explain the Data</h3>
+                    <p class="card-body">Look at a chart or infographic from the video. Explain the data trends using professional, analytical language.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">6</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-balance-scale text-primary mr-2"></i>Share Your Opinion</h3>
+                    <p class="card-body">Debate the big themes. Tell me if you agree or disagree with specific statements and explain why.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-accent flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">7</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-briefcase text-accent mr-2"></i>The Boardroom</h3>
+                    <p class="card-body">Enter a formal role-play. Give a speech, make an argument, or deliver a proposal. Sound authoritative.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-accent flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">8</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-mug-hot text-accent mr-2"></i>The Water Cooler</h3>
+                    <p class="card-body">Switch to a casual role-play. Practice the relaxed tone needed for chatting with colleagues during a break.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-accent flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">9</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-arrow-trend-up text-accent mr-2"></i>What Happens Next</h3>
+                    <p class="card-body">Wrap up by predicting what will happen next with the topic we just discussed.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="js-workflow-content hidden" data-tab="post-class">
+        <div class="mx-auto max-w-4xl">
+          <div class="text-center mb-8">
+            <p class="section-body max-w-2xl mx-auto">Cement the skills. Structured follow-up to ensure you remember what you practiced.</p>
+          </div>
+
+          <div class="relative">
+            <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-primary/20 hidden lg:block"></div>
+
+            <div class="space-y-8 js-workflow-cards">
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">1</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-pen-to-square text-primary mr-2"></i>Your Assignment</h3>
+                    <p class="card-body">Complete a short writing task or record a spoken answer to a specific question about the lesson.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative workflow-card-animated">
+                <div class="flex items-start gap-6">
+                  <div class="flex-shrink-0 w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-lg z-10"><span class="text-white font-semibold text-xl">2</span></div>
+                  <div class="base-card no-hover w-full">
+                    <h3 class="card-heading mb-2"><i class="fas fa-comment-dots text-primary mr-2"></i>Detailed Feedback</h3>
+                    <p class="card-body">We review your assignment and give you notes on grammar, structure, and tone to help you improve.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-background py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="mx-auto max-w-5xl text-center mb-16">
+        <h2 class="section-heading">Pick your topic.</h2>
+        <p class="section-body max-w-4xl mx-auto mb-8">Choose from our topic library or bring your own videos. Same rigorous process, but focused on what matters to you.</p>
+
+        <div class="js-content-toggle">
+          <div class="flex flex-col sm:flex-row justify-center gap-4 mb-12">
+            <button class="js-content-toggle-btn-a px-6 py-4 rounded-xl border-2 transition-all duration-300 flex items-center justify-center gap-3 w-full sm:w-auto min-w-[200px]">
+              <i class="fas fa-book"></i>
+              <span class="font-semibold">Our Topic Library</span>
+            </button>
+            <button class="js-content-toggle-btn-b px-6 py-4 rounded-xl border-2 transition-all duration-300 flex items-center justify-center gap-3 w-full sm:w-auto min-w-[200px]">
+              <i class="fas fa-upload"></i>
+              <span class="font-semibold">Bring Your Own</span>
+            </button>
+          </div>
+
+          <div class="js-content-toggle-pane-a">
+            <div class="js-topics-carousel" data-items-per-page="5">
+              <div class="flex items-center justify-between mb-6">
+                <p class="text-muted text-sm js-topics-counter">1-5 of 10</p>
+                <div class="flex items-center gap-3">
+                  <button class="topic-nav js-topics-prev w-10 h-10 rounded-full bg-surface border border-border flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all duration-300 text-dark">
+                    <i class="fas fa-chevron-left"></i>
+                  </button>
+                  <button class="topic-nav js-topics-next w-10 h-10 rounded-full bg-surface border border-border flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all duration-300 text-dark">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <article class="js-topics-item bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9;">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Negotiation</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Close the deal without sounding aggressive.</div>
+                      <div class="mt-3 text-sm text-white/80">Role-play concessions, trade-offs, and final recommendations.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Negotiation Skills</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Practice the language of compromise, leverage, and next steps so you can negotiate firmly without losing clarity or rapport.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #0A5CFF, #1d4ed8);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Presenting</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Turn a messy slide into a clean explanation.</div>
+                      <div class="mt-3 text-sm text-white/80">Summaries, transitions, and executive-level signposting.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Presentations</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Learn how to frame key points, guide an audience through evidence, and sound confident when questions interrupt your flow.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #1d4ed8, #0f766e);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Small Talk</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Sound natural before the meeting starts.</div>
+                      <div class="mt-3 text-sm text-white/80">Relaxed tone, follow-up questions, and smooth topic shifts.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Small Talk</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Practice informal office conversations so you can connect with colleagues without sounding scripted or overly formal.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #2563eb, #7c3aed);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Interviews</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Answer tough questions without rambling.</div>
+                      <div class="mt-3 text-sm text-white/80">Structure examples, highlight impact, and stay concise.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Interview Prep</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Build fluent, evidence-based answers for interviews, promotions, and high-stakes internal discussions.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #0A5CFF, #0891b2);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Analysis</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Explain charts like a decision-maker.</div>
+                      <div class="mt-3 text-sm text-white/80">Trends, comparisons, risk, and what the numbers imply.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Market Analysis</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Use the language of growth, uncertainty, and strategy to interpret charts, articles, and executive commentary.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item hidden bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #0f766e, #0A5CFF);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Leadership</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Lead the room without sounding blunt.</div>
+                      <div class="mt-3 text-sm text-white/80">Delegation, alignment, and diplomatic disagreement.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Team Management</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Practice giving direction, setting expectations, and correcting course while sounding clear, calm, and credible.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item hidden bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #4338ca, #0A5CFF);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Tech</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Review a product without vague filler.</div>
+                      <div class="mt-3 text-sm text-white/80">Trade-offs, use cases, and feature prioritization.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Tech Reviews</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Describe products, tools, and workflows with sharper technical vocabulary and more precise opinions.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item hidden bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #E07A5F, #0A5CFF);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Sales</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Pitch with confidence, not pressure.</div>
+                      <div class="mt-3 text-sm text-white/80">Value framing, objections, and clearer calls to action.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Sales Pitching</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Sharpen the language of persuasion so your recommendations sound focused, credible, and commercially aware.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item hidden bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #0891b2, #6366f1);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Calls</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Stop losing clarity on video calls.</div>
+                      <div class="mt-3 text-sm text-white/80">Interrupt politely, recap decisions, and redirect discussions.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Conference Calls</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Build fluency for fast-moving meetings where you need to clarify, summarize, and keep the group aligned in real time.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="js-topics-item hidden bg-surface rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-border flex flex-col md:flex-row md:h-[calc(22.5rem*9/16)]">
+                  <div class="topic-thumb relative w-full md:w-[22.5rem] md:h-full flex-shrink-0 overflow-hidden p-6 flex flex-col justify-between text-white" style="aspect-ratio: 16/9; background: radial-gradient(circle at top right, rgba(255,255,255,0.24), transparent 32%), linear-gradient(135deg, #1d4ed8, #E07A5F);">
+                    <div class="topic-pill self-start rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]">Conflict</div>
+                    <div class="text-left">
+                      <div class="text-3xl font-bold leading-tight">Disagree without sounding defensive.</div>
+                      <div class="mt-3 text-sm text-white/80">Softening language, escalation, and constructive pushback.</div>
+                    </div>
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col justify-between overflow-hidden text-left gap-3">
+                    <div>
+                      <h3 class="text-base font-bold text-dark mb-2 line-clamp-2">Conflict Resolution</h3>
+                      <p class="text-muted text-sm leading-relaxed line-clamp-3">Practice high-friction conversations where precision, tone, and emotional control matter as much as grammar.</p>
+                    </div>
+                    <div>
+                      <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="topic-card-link inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors duration-200">
+                        <i class="fas fa-calendar-plus text-xs"></i>
+                        Book a class on this topic
+                        <i class="topic-arrow fas fa-arrow-right text-xs transition-transform duration-200"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 mt-6">
+                <p class="text-muted text-sm js-topics-counter">1-5 of 10</p>
+                <div class="flex items-center gap-3">
+                  <button class="topic-nav js-topics-prev w-10 h-10 rounded-full bg-surface border border-border flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all duration-300 text-dark">
+                    <i class="fas fa-chevron-left"></i>
+                  </button>
+                  <button class="topic-nav js-topics-next w-10 h-10 rounded-full bg-surface border border-border flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all duration-300 text-dark">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="js-content-toggle-pane-b hidden">
+            <div class="max-w-3xl mx-auto">
+              <div class="base-card border-primary/20">
+                <div class="text-center">
+                  <div class="w-20 h-20 rounded-full bg-primary flex items-center justify-center mx-auto mb-6 shadow-lg shadow-primary/20">
+                    <i class="fas fa-upload text-white text-3xl"></i>
+                  </div>
+                  <h3 class="text-2xl font-bold text-dark mb-4">Use your own material.</h3>
+                  <p class="text-muted text-lg leading-relaxed mb-8 max-w-xl mx-auto">
+                    Send a YouTube video, a company report, or an email thread. We build the full workflow around <strong>your</strong> material within 24 hours. Same process, 100% relevant to your work.
+                  </p>
+                  <a href="https://cal.com/fluentrx/clint-intro" target="_blank" rel="noopener noreferrer" class="primary-button">
+                    <i class="fas fa-paper-plane"></i>
+                    <span>Book a Free Intro Call</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      initWorkflowToggle();
+      initWorkflowCards();
+      initContentOptionToggle();
+      initTopicsCarousel();
+    });
+
+    function initWorkflowToggle() {
+      document.querySelectorAll(".js-workflow-toggle").forEach(function (container) {
+        const tabs = Array.from(container.querySelectorAll(".js-workflow-tab"));
+        const panels = Array.from(container.querySelectorAll(".js-workflow-content"));
+        const defaultTab = container.dataset.defaultTab || "in-class";
+
+        function showTab(tabName) {
+          tabs.forEach(function (tab) {
+            const active = tab.dataset.tab === tabName;
+            tab.classList.toggle("tab-active", active);
+            tab.classList.toggle("tab-inactive", !active);
+          });
+
+          panels.forEach(function (panel) {
+            const active = panel.dataset.tab === tabName;
+            panel.classList.toggle("hidden", !active);
+            panel.classList.toggle("animate-fade-in", active);
+          });
+        }
+
+        tabs.forEach(function (tab) {
+          tab.addEventListener("click", function () {
+            showTab(tab.dataset.tab);
+          });
+        });
+
+        showTab(defaultTab);
+      });
+    }
+
+    function initWorkflowCards() {
+      const cards = document.querySelectorAll(".workflow-card-animated");
+      if (!("IntersectionObserver" in window)) {
+        cards.forEach(function (card) {
+          card.classList.add("is-visible");
+        });
+        return;
+      }
+
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry, index) {
+          if (entry.isIntersecting) {
+            setTimeout(function () {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }, index * 80);
+          }
+        });
+      }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+
+      cards.forEach(function (card) {
+        observer.observe(card);
+      });
+    }
+
+    function initContentOptionToggle() {
+      document.querySelectorAll(".js-content-toggle").forEach(function (container) {
+        const buttonA = container.querySelector(".js-content-toggle-btn-a");
+        const buttonB = container.querySelector(".js-content-toggle-btn-b");
+        const paneA = container.querySelector(".js-content-toggle-pane-a");
+        const paneB = container.querySelector(".js-content-toggle-pane-b");
+
+        function toggle(showA) {
+          paneA.classList.toggle("hidden", !showA);
+          paneB.classList.toggle("hidden", showA);
+          buttonA.classList.toggle("toggle-active", showA);
+          buttonA.classList.toggle("toggle-inactive", !showA);
+          buttonB.classList.toggle("toggle-active", !showA);
+          buttonB.classList.toggle("toggle-inactive", showA);
+        }
+
+        buttonA.addEventListener("click", function () { toggle(true); });
+        buttonB.addEventListener("click", function () { toggle(false); });
+        toggle(true);
+      });
+    }
+
+    function initTopicsCarousel() {
+      document.querySelectorAll(".js-topics-carousel").forEach(function (carousel) {
+        const items = Array.from(carousel.querySelectorAll(".js-topics-item"));
+        const prevButtons = Array.from(carousel.querySelectorAll(".js-topics-prev"));
+        const nextButtons = Array.from(carousel.querySelectorAll(".js-topics-next"));
+        const counters = Array.from(carousel.querySelectorAll(".js-topics-counter"));
+        const perPage = Number(carousel.dataset.itemsPerPage || 5);
+        let currentPage = 0;
+
+        function totalPages() {
+          return Math.ceil(items.length / perPage);
+        }
+
+        function updateVisibility() {
+          const start = currentPage * perPage;
+          const end = start + perPage;
+
+          items.forEach(function (item, index) {
+            const visible = index >= start && index < end;
+            item.classList.toggle("hidden", !visible);
+            item.classList.toggle("animate-fade-in", visible);
+          });
+        }
+
+        function updateButtons() {
+          const firstPage = currentPage === 0;
+          const lastPage = currentPage >= totalPages() - 1;
+
+          prevButtons.forEach(function (button) {
+            button.disabled = firstPage;
+          });
+
+          nextButtons.forEach(function (button) {
+            button.disabled = lastPage;
+          });
+        }
+
+        function updateCounters() {
+          const start = currentPage * perPage + 1;
+          const end = Math.min((currentPage + 1) * perPage, items.length);
+          const text = start + "-" + end + " of " + items.length;
+          counters.forEach(function (counter) {
+            counter.textContent = text;
+          });
+        }
+
+        function render() {
+          updateVisibility();
+          updateButtons();
+          updateCounters();
+        }
+
+        prevButtons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            if (currentPage > 0) {
+              currentPage -= 1;
+              render();
+            }
+          });
+        });
+
+        nextButtons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            if (currentPage < totalPages() - 1) {
+              currentPage += 1;
+              render();
+            }
+          });
+        });
+
+        render();
+      });
+    }
+  </script>
+</body>
+</html>
